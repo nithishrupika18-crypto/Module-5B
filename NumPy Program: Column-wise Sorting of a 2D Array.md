@@ -35,3 +35,4 @@ print(sorted_arr)
 <img width="547" height="197" alt="image" src="https://github.com/user-attachments/assets/4302de6a-f865-4378-9de0-4a83197d7fc8" />
 
 ## Result
+The given program is executed
